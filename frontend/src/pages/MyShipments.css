@@ -1,0 +1,80 @@
+.my-shipments-page {
+  padding: 1.75rem 1.5rem;
+}
+
+@media (max-width: 480px) {
+  .my-shipments-page {
+    padding: 1rem;
+  }
+}
+
+.my-shipments-page h1 {
+  margin: 0 0 1rem 0;
+  color: var(--text);
+}
+
+.btn-primary {
+  padding: 0.6rem 1.2rem;
+  background: linear-gradient(180deg, rgba(255, 107, 53, 1), rgba(233, 79, 22, 1));
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  box-shadow: 0 14px 28px rgba(255, 107, 53, 0.18);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 40px rgba(255, 107, 53, 0.22);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.my-shipments-page table {
+  background: var(--card-bg);
+  border: 1px solid rgba(78, 111, 166, 0.35);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.my-shipments-page th,
+.my-shipments-page td {
+  border-bottom: 1px solid rgba(78, 111, 166, 0.25);
+}
+
+.my-shipments-page th {
+  background: rgba(7, 10, 18, 0.35);
+}
+
+.status-badge {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.status-pending { background: rgba(243, 156, 18, 0.22); color: rgba(255, 220, 170, 0.95); border-color: rgba(243, 156, 18, 0.35); }
+.status-ready_for_transport { background: rgba(52, 152, 219, 0.22); color: rgba(210, 240, 255, 0.95); border-color: rgba(52, 152, 219, 0.35); }
+.status-in_transit { background: rgba(155, 89, 182, 0.22); color: rgba(236, 210, 255, 0.95); border-color: rgba(155, 89, 182, 0.35); }
+.status-delivered { background: rgba(46, 204, 113, 0.22); color: rgba(205, 255, 224, 0.95); border-color: rgba(46, 204, 113, 0.35); }
+.status-cancelled { background: rgba(149, 165, 166, 0.18); color: rgba(240, 240, 240, 0.9); border-color: rgba(149, 165, 166, 0.3); }
+
+.btn-sm {
+  padding: 0.35rem 0.75rem;
+  background: rgba(255, 107, 53, 0.12);
+  color: #fff;
+  border: 1px solid rgba(255, 107, 53, 0.35);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: transform 0.15s, background 0.15s;
+}
+
+.btn-sm:hover {
+  background: rgba(255, 107, 53, 0.18);
+  transform: translateY(-1px);
+}

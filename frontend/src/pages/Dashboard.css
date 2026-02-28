@@ -1,0 +1,199 @@
+.dashboard-page {
+  padding: 1.75rem 1.5rem;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  color: var(--text);
+  letter-spacing: 0.2px;
+}
+
+.dashboard-subtitle {
+  margin: 0.15rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.btn-refresh {
+  padding: 0.5rem 1rem;
+  background: rgba(7, 10, 18, 0.35);
+  color: #fff;
+  border: 1px solid rgba(78, 111, 166, 0.35);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.15s, border-color 0.15s;
+}
+
+.btn-refresh:hover {
+  background: rgba(68, 215, 255, 0.08);
+  border-color: rgba(68, 215, 255, 0.25);
+  transform: translateY(-1px);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-page {
+    padding: 1rem;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+}
+
+.stat-card {
+  background: var(--card-bg);
+  border: 1px solid rgba(78, 111, 166, 0.35);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(68, 215, 255, 0.22);
+}
+
+.stat-value {
+  display: block;
+  font-size: 2.15rem;
+  font-weight: 700;
+  color: var(--card-color, var(--primary));
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.filtered-list {
+  margin-top: 2rem;
+}
+
+.filtered-list h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.filtered-list table {
+  background: var(--card-bg);
+  border: 1px solid rgba(78, 111, 166, 0.35);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.filtered-list th,
+.filtered-list td {
+  border-bottom: 1px solid rgba(78, 111, 166, 0.25);
+}
+
+.filtered-list th {
+  background: rgba(7, 10, 18, 0.35);
+}
+
+.btn-sm {
+  padding: 0.35rem 0.75rem;
+  background: rgba(255, 107, 53, 0.12);
+  color: #fff;
+  border: 1px solid rgba(255, 107, 53, 0.35);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: transform 0.15s, background 0.15s;
+}
+
+.btn-sm:hover {
+  background: rgba(255, 107, 53, 0.18);
+  transform: translateY(-1px);
+}
+
+/* Últimas solicitudes (cuando no hay filtro) */
+.dashboard-recent {
+  margin-top: 2rem;
+}
+
+.dashboard-recent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.dashboard-recent-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.dashboard-recent-hint {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.dashboard-table table {
+  background: var(--card-bg);
+  border: 1px solid rgba(78, 111, 166, 0.35);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  border-bottom: 1px solid rgba(78, 111, 166, 0.25);
+}
+
+.dashboard-table th {
+  background: rgba(7, 10, 18, 0.35);
+}
+
+.dashboard-recent .status-badge {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.dashboard-recent .status-pending { background: rgba(243, 156, 18, 0.22); color: rgba(255, 220, 170, 0.95); }
+.dashboard-recent .status-ready_for_transport { background: rgba(52, 152, 219, 0.22); color: rgba(210, 240, 255, 0.95); }
+.dashboard-recent .status-in_transit { background: rgba(155, 89, 182, 0.22); color: rgba(236, 210, 255, 0.95); }
+.dashboard-recent .status-delivered { background: rgba(46, 204, 113, 0.22); color: rgba(205, 255, 224, 0.95); }
+.dashboard-recent .status-cancelled { background: rgba(149, 165, 166, 0.18); color: rgba(240, 240, 240, 0.9); }

@@ -1,0 +1,60 @@
+.all-shipments-page {
+  padding: 1.75rem 1.5rem;
+}
+
+@media (max-width: 480px) {
+  .all-shipments-page {
+    padding: 1rem;
+  }
+}
+
+.all-shipments-page h1 {
+  margin: 0 0 1rem 0;
+  color: var(--text);
+  letter-spacing: 0.2px;
+}
+
+.all-shipments-page select {
+  padding: 0.5rem 1rem;
+  border: 1px solid rgba(78, 111, 166, 0.35);
+  border-radius: 999px;
+  background: rgba(7, 10, 18, 0.55);
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.all-shipments-page .table-wrap {
+  overflow-x: auto;
+}
+
+.all-shipments-page table {
+  background: var(--card-bg);
+  border: 1px solid rgba(78, 111, 166, 0.35);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.all-shipments-page th,
+.all-shipments-page td {
+  border-bottom: 1px solid rgba(78, 111, 166, 0.25);
+}
+
+.all-shipments-page th {
+  background: rgba(7, 10, 18, 0.35);
+}
+
+.all-shipments-page .btn-sm {
+  padding: 0.35rem 0.75rem;
+  background: rgba(255, 107, 53, 0.12);
+  color: #fff;
+  border: 1px solid rgba(255, 107, 53, 0.35);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: transform 0.15s, background 0.15s;
+}
+
+.all-shipments-page .btn-sm:hover {
+  background: rgba(255, 107, 53, 0.18);
+  transform: translateY(-1px);
+}
